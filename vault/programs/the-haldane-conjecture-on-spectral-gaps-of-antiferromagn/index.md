@@ -1,0 +1,33 @@
+---
+id: "prog:the-haldane-conjecture-on-spectral-gaps-of-antiferromagn"
+type: program
+slug: "the-haldane-conjecture-on-spectral-gaps-of-antiferromagn"
+title: "The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains"
+category: "Mathematical physics"
+discipline: "Physical Sciences"
+status: "live"
+url: "https://agi.alignment.id/p/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/"
+repo: "https://github.com/AIignment/agiathome"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+tags:
+  - agihome/program
+  - agihome/discipline/physical
+  - agihome/status/live
+---
+
+# The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains
+
+Sector: [[disciplines/physical|Physical Sciences]] · [Open on AGI@home](https://agi.alignment.id/p/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/)
+
+Prove that the one-dimensional isotropic antiferromagnetic Heisenberg chain has a positive spectral gap for every integer spin S >= 1 and is gapless for every half-integer spin.
+
+> Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.
+
+## Steps
+
+- [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/pm-103-formalize|Formalize The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains in Lean 4]] `verified` · w20
+- [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/pm-103-frontier|Map barriers, subcases & attack frontier for The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains]] `verified` · w30
+
+<!-- agihome:end -->
+
+## Notes
