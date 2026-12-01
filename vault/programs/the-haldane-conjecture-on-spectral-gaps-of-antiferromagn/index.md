@@ -27,6 +27,8 @@ Prove that the one-dimensional isotropic antiferromagnetic Heisenberg chain has 
 
 - [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/pm-103-formalize|Formalize The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains in Lean 4]] `verified` · w20
 - [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/pm-103-frontier|Map barriers, subcases & attack frontier for The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains]] `verified` · w30
+- [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/frt_874b60229343|Push the frontier: The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains]] `verified` · w60
+- [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/task_ec6612c41967de37|Compute finite-block AKLT density eigenvalues using the transfer channel]] `verified` · w10
 
 <!-- agihome:end -->
 

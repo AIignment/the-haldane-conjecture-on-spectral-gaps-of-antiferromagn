@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for The Haldane Conjecture on S
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/#step-pm-103-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/pm-103-formalize|Formalize The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains in Lean 4]]
+
+### Unlocks
+
+- [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/frt_874b60229343|Push the frontier: The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains]]
 
 <!-- agihome:end -->
 

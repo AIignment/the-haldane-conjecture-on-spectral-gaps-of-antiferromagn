@@ -6,7 +6,7 @@ title: "Formalize The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Q
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/#step-pm-103-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of The Hal
 ### Unlocks
 
 - [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/pm-103-frontier|Map barriers, subcases & attack frontier for The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains]]
+- [[programs/the-haldane-conjecture-on-spectral-gaps-of-antiferromagn/frt_874b60229343|Push the frontier: The Haldane Conjecture on Spectral Gaps of Antiferromagnetic Quantum Spin Chains]]
 
 <!-- agihome:end -->
 
